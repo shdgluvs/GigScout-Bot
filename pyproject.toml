@@ -1,0 +1,15 @@
+[project]
+name = "gigscout-bot"
+version = "0.1.0"
+description = "Telegram bot for monitoring Kwork freelance projects"
+readme = "README.md"
+authors = [
+    { name = "shdgluvs", email = "shdgluv@icloud.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.22.0",
+    "beautifulsoup4>=4.15.0",
+    "httpx[http2]>=0.28.1",
+    "python-dotenv>=1.2.1",
+]
